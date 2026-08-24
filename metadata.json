@@ -1,0 +1,6 @@
+{
+  "name": "SniperJournal",
+  "description": "Dark-themed performance trading journal with Google Sheets & GAS backend, execution logging, monthly calendar heatmap, SQN analytics, and playbook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
